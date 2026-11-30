@@ -1,0 +1,292 @@
+{
+  "format": "jdes",
+  "version": 1,
+  "kind": "flowchart",
+  "title": "Flowchart Project 2",
+  "settings": {
+    "grid": true,
+    "snap": true,
+    "guides": true,
+    "checks": true,
+    "disabledChecks": [],
+    "theme": "colour"
+  },
+  "pages": [
+    {
+      "id": "p7p9u5lt73j",
+      "name": "Page 1",
+      "shapes": [
+        {
+          "id": "s7p9u5d03ak",
+          "type": "fc.terminator",
+          "x": 190,
+          "y": 14,
+          "w": 140,
+          "h": 52,
+          "text": "START",
+          "style": {}
+        },
+        {
+          "id": "s7p9u5gwqtl",
+          "type": "fc.io",
+          "x": 165,
+          "y": 98,
+          "w": 216,
+          "h": 90,
+          "text": "OUTPUT \"This program calculates the weekly pay for an employee bonuses included\"",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s7p9u53mlwm",
+          "type": "fc.process",
+          "x": 160,
+          "y": 537,
+          "w": 200,
+          "h": 64,
+          "text": "SET average = (num1 + num2 + num3) / 3",
+          "style": {}
+        },
+        {
+          "id": "s7p9u5dncdn",
+          "type": "fc.decision",
+          "x": 190,
+          "y": 628,
+          "w": 140,
+          "h": 88,
+          "text": "average > 10?",
+          "style": {}
+        },
+        {
+          "id": "s7p9u5pr8uo",
+          "type": "fc.io",
+          "x": -5,
+          "y": 770,
+          "w": 190,
+          "h": 64,
+          "text": "PRINT \"Average is greater than 10\"",
+          "style": {}
+        },
+        {
+          "id": "s7p9u59vdtp",
+          "type": "fc.io",
+          "x": 335,
+          "y": 770,
+          "w": 190,
+          "h": 64,
+          "text": "PRINT \"Average is low\"",
+          "style": {}
+        },
+        {
+          "id": "s7p9u5b9psq",
+          "type": "fc.terminator",
+          "x": 190,
+          "y": 896,
+          "w": 140,
+          "h": 52,
+          "text": "STOP",
+          "style": {}
+        },
+        {
+          "id": "s7p9u5sc6gy",
+          "type": "fc.annotation",
+          "x": 450,
+          "y": 537,
+          "w": 190,
+          "h": 60,
+          "text": "Integer division would lose the decimal part",
+          "style": {}
+        },
+        {
+          "id": "s7vg2drjb71v",
+          "type": "fc.process",
+          "x": 160,
+          "y": 224,
+          "w": 221,
+          "h": 76,
+          "text": "DECLARE employeeName, employeeRole AS String",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s7yoal6n011y",
+          "type": "fc.io",
+          "x": 180,
+          "y": 336,
+          "w": 190,
+          "h": 65,
+          "text": "OUTPUT \"Enter employee name\"",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s81o1gtneu28",
+          "type": "fc.io",
+          "x": 180,
+          "y": 437,
+          "w": 190,
+          "h": 67,
+          "text": "INPUT to employeeName AS String",
+          "style": {},
+          "data": {}
+        }
+      ],
+      "connectors": [
+        {
+          "id": "c7p9u5t5b8r",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u5d03ak"
+          },
+          "target": {
+            "shape": "s7p9u5gwqtl"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7p9u51faut",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u53mlwm"
+          },
+          "target": {
+            "shape": "s7p9u5dncdn"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7p9u5lckiu",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u5dncdn",
+            "port": "w"
+          },
+          "target": {
+            "shape": "s7p9u5pr8uo"
+          },
+          "route": "orthogonal",
+          "style": {},
+          "label": "Yes"
+        },
+        {
+          "id": "c7p9u5ulvdv",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u5dncdn",
+            "port": "e"
+          },
+          "target": {
+            "shape": "s7p9u59vdtp"
+          },
+          "route": "orthogonal",
+          "style": {},
+          "label": "No"
+        },
+        {
+          "id": "c7p9u5etg0w",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u5pr8uo"
+          },
+          "target": {
+            "shape": "s7p9u5b9psq",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7p9u59tvzx",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u59vdtp"
+          },
+          "target": {
+            "shape": "s7p9u5b9psq",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7p9u5x7hxz",
+          "type": "connector",
+          "kind": "fc.annotation",
+          "source": {
+            "shape": "s7p9u5sc6gy",
+            "port": "w"
+          },
+          "target": {
+            "shape": "s7p9u53mlwm"
+          },
+          "route": "straight",
+          "style": {}
+        },
+        {
+          "id": "c7w5mktr9w1w",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7p9u5gwqtl",
+            "port": "s"
+          },
+          "target": {
+            "shape": "s7vg2drjb71v",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7wc78kt5c1x",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7vg2drjb71v",
+            "port": "s"
+          },
+          "target": {
+            "shape": "s7yoal6n011y"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c7yrp0rjcy1z",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s7yoal6n011y"
+          },
+          "target": {
+            "shape": "s81o1gtneu28"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c81qosxqzm2l",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s81o1gtneu28"
+          },
+          "target": {
+            "shape": "s7p9u53mlwm",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        }
+      ]
+    }
+  ]
+}

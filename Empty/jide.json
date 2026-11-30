@@ -1,0 +1,47 @@
+{
+  "format": "jide-config",
+  "version": 1,
+  "recent": [
+    {
+      "path": "Pseudo",
+      "at": 1796032781791
+    },
+    {
+      "path": "Pseudocode",
+      "at": 1796032770002
+    },
+    {
+      "path": "Vectors",
+      "at": 1795428486615
+    }
+  ],
+  "settings": {
+    "theme": "dark",
+    "fontSize": 14,
+    "zoom": 130,
+    "wordWrap": false,
+    "autoIndent": true,
+    "tabSize": 4,
+    "insertSpaces": true,
+    "minimap": true,
+    "minimapSize": "medium",
+    "lineNumbers": true,
+    "pseudocodeChecks": true,
+    "pseudocodeRulesOff": "",
+    "scopeLines": true,
+    "activeLine": true,
+    "bracketMatching": true,
+    "closeBrackets": true,
+    "autocomplete": true,
+    "liveErrors": true,
+    "quickInfo": true,
+    "panelPosition": "bottom",
+    "runIn": "window",
+    "confirmCloseRunning": true,
+    "jaiCode": true,
+    "jaiLine": true,
+    "jaiTyping": true,
+    "jaiModel": "coder-0.5b",
+    "jaiDevice": "auto"
+  }
+}

@@ -1,0 +1,25 @@
+//Comments
+//Program is designed to take three numbers in, calculate the averages and display the result
+//User Story
+//As a user the first thing i see is a message saying "This program calculates the average of three numbers"
+// Next the program asks me to "Enter number 1: "
+// I enter the number 5
+// Next the program asks me to "Enter number 2: "
+// I enter the number 50
+// Next the program asks me to "Enter number 3: "
+// I enter the number 1666
+//The program displays "The average of the numbers 5, 50 and 1666 is 573.67"
+START
+    PRINT "This program calculates the average of 3 numbers"
+    DECLARE num1, num2, num3 AS Integer
+    PRINT "Enter number 1:"
+    INPUT to num1 AS Integer
+    PRINT "Enter number 2:"
+    INPUT to num2 AS Integer
+    PRINT "Enter number 3:"
+    INPUT to num3 AS Integer
+    DECLARE average AS Integer
+    SET average = (num1 + num2 + num3)/3
+    PRINT "Average of the numbers " + num1 + num2 + num3 + " is " + average
+    
+STOP

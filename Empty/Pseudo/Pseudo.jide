@@ -1,0 +1,10 @@
+{
+  "format": "jide-workspace",
+  "version": 1,
+  "projects": [
+    "Pseudocode Project",
+    "Flowchart Project",
+    "Pseudocode Project 2",
+    "Flowchart Project 2"
+  ]
+}

@@ -1,0 +1,44 @@
+// Display the text "This calculates the weekly pay including bonuses for every staff"
+//We need the employee name
+//we need the employee role
+// store the base pay in a variable
+// ask the number of hours worked that week
+// multiply the number of hours by the approprait pay given 
+// ask for the total weekly sales and number of customers served
+START
+   PRINT "This program calculates the weekly pay for an employee bonuses included"
+   DECLARE employeeName, employeeRole AS String
+   PRINT "Enter employee name"
+   INPUT TO employeeName AS String
+   PRINT "Enter employee role"
+   INPUT TO employeeRole AS String
+
+   DECLARE currentAmount AS Integer
+   SET currentAmount = 50
+
+   DECLARE hoursPerWeek AS Integer
+   PRINT "Enter the number of hours you worked this week"
+   INPUT TO hoursPerWeek AS Integer
+
+   IF employeeRole IS EQUAL TO 'manager' THEN
+      SET currentAmount = currentAmount + (hoursPerWeek * 15)
+      DECLARE salesThisWeek AS Integer
+      PRINT "Enter the total number of sales this week:"
+      INPUT TO salesThisWeek AS Integer
+   ELSE
+      SET currentAmount = currentAmount + (hoursPerWeek * 10) 
+   END IF
+
+
+   DECLARE customersServed AS Integer
+   PRINT "Enter the total number of customers served this week (managers enter for all employees)"
+   INPUT TO customersServed AS Integer
+
+   IF salesThisWeek >= 3500 AND customersServed >= 300 AND employeeRole IS EQUAL TO 'manager' THEN
+      SET currentAmount = currentAmount + 50
+   ELSE IF customersServed >= 120 AND employeeRole IS NOT EQUAL TO 'manager' THEN
+      SET currentAmount = currentAmount + 30 
+   END IF
+
+   PRINT "Your pay for this week is: " + currentAmount
+STOP

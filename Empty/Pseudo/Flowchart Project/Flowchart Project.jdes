@@ -1,0 +1,135 @@
+{
+  "format": "jdes",
+  "version": 1,
+  "kind": "flowchart",
+  "title": "Flowchart Project",
+  "settings": {
+    "grid": true,
+    "snap": true,
+    "guides": true,
+    "checks": true,
+    "disabledChecks": [],
+    "theme": "colour"
+  },
+  "pages": [
+    {
+      "id": "p5jx232rax1",
+      "name": "Page 1",
+      "shapes": [
+        {
+          "id": "s5k6i2z1zz4",
+          "type": "fc.terminator",
+          "x": 220,
+          "y": -190,
+          "w": 140,
+          "h": 52,
+          "text": "Start",
+          "style": {}
+        },
+        {
+          "id": "s5khduwr1o5",
+          "type": "fc.io",
+          "x": 180,
+          "y": -2,
+          "w": 199,
+          "h": 101,
+          "text": "OUTPUT \"This program calculates the average of 3 numbers.\"",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s5o9vevjvub",
+          "type": "fc.io",
+          "x": 180,
+          "y": 148,
+          "w": 150,
+          "h": 64,
+          "text": "OUTPUT \"Enter number1\"",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s5p7dmdstdd",
+          "type": "fc.io",
+          "x": 170,
+          "y": 248,
+          "w": 150,
+          "h": 64,
+          "text": "INPUT to num1",
+          "style": {},
+          "data": {}
+        },
+        {
+          "id": "s5tzp6wt1zf",
+          "type": "fc.process",
+          "x": 210,
+          "y": -102,
+          "w": 140,
+          "h": 64,
+          "text": "DECLARE num1, num2, num3 AS Integer",
+          "style": {},
+          "data": {}
+        }
+      ],
+      "connectors": [
+        {
+          "id": "c5khduwk8u6",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s5k6i2z1zz4",
+            "port": "s"
+          },
+          "target": {
+            "shape": "s5tzp6wt1zf"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c5p2uaq61xc",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s5khduwr1o5",
+            "port": "s"
+          },
+          "target": {
+            "shape": "s5o9vevjvub"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c5quqxl6ake",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s5o9vevjvub",
+            "port": "s"
+          },
+          "target": {
+            "shape": "s5p7dmdstdd",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        },
+        {
+          "id": "c5u2214fuqg",
+          "type": "connector",
+          "kind": "fc.flow",
+          "source": {
+            "shape": "s5tzp6wt1zf"
+          },
+          "target": {
+            "shape": "s5khduwr1o5",
+            "port": "n"
+          },
+          "route": "orthogonal",
+          "style": {}
+        }
+      ]
+    }
+  ]
+}
