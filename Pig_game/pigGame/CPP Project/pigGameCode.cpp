@@ -120,7 +120,15 @@ int main()
                 }
 
                 turnOver = true;
+            } else {
+                cout << "Please press 'r' or 'h' " << endl;
             }
         }
+
+        if(playing){
+            activePlayer = 1 - activePlayer;
+        }
     }
+
+    return 0;
 }
