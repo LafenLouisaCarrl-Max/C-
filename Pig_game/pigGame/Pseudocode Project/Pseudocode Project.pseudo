@@ -1,0 +1,103 @@
+START
+  START
+
+    FUNCTION drawDice(n)
+        decide which of the 7 pip positions are on for n
+        print the top border
+        print the three rows of the dice face
+        print the bottom border
+    END FUNCTION
+
+    FUNCTION instructions()
+        ASK "Read the instructions? y/n"
+        IF answer is 'y' THEN
+            DISPLAY the rules
+        END IF
+    END FUNCTION
+
+    FUNCTION dice() RETURNS integer
+        RETURN random number from 1 to 6
+    END FUNCTION
+
+    FUNCTION registerPlayer(i) RETURNS string
+        ASK for player i's name
+        RETURN the name
+    END FUNCTION
+
+    FUNCTION rollDiceQuestion() RETURNS char
+        ASK "Roll (r) or Hold (h)?"
+        RETURN the answer
+    END FUNCTION
+
+
+    FUNCTION main()
+
+        SEED the random number generator once
+
+        DISPLAY welcome message
+
+        // Setup
+        FOR each of the 2 players
+            ADD registerPlayer(i) to the players list
+        END FOR
+
+        CALL instructions()
+
+        SET WINNING_SCORE to 100
+        SET totalScores for both players to 0
+        SET activePlayer to 0
+        SET playing to true
+
+        // Main game loop (one pass = one turn)
+        WHILE playing is true
+
+            SET currentScore to 0
+            SET turnOver to false
+            DISPLAY whose turn it is
+
+            // Turn loop (one pass = one decision)
+            WHILE turnOver is false
+
+                SET choice to rollDiceQuestion()
+
+                IF choice is 'r' THEN
+                    SET roll to dice()
+                    CALL drawDice(roll)
+
+                    IF roll is 1 THEN
+                        DISPLAY "You rolled a 1!"
+                        SET currentScore to 0
+                        SET turnOver to true
+                    ELSE
+                        ADD roll to currentScore
+                        DISPLAY currentScore
+                    END IF
+
+                ELSE IF choice is 'h' THEN
+                    ADD currentScore to the active player's totalScore
+                    DISPLAY the active player's totalScore
+
+                    IF totalScore >= WINNING_SCORE THEN
+                        DISPLAY the active player wins
+                        SET playing to false
+                    END IF
+
+                    SET turnOver to true
+
+                ELSE
+                    DISPLAY "Please press r or h"
+                END IF
+
+            END WHILE
+
+            // Switch players
+            IF playing is true THEN
+                SET activePlayer to (1 - activePlayer)
+            END IF
+
+        END WHILE
+
+    END FUNCTION
+
+END  
+STOP
